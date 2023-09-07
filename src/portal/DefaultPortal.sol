@@ -8,6 +8,7 @@ import { AttestationPayload } from "../types/Structs.sol";
  * @title Default Portal
  * @author Consensys
  * @notice This contract aims to provide a default portal
+ * @dev This Portal does not add any logic to the AbstractPortal
  */
 contract DefaultPortal is AbstractPortal {
   function _beforeAttest(AttestationPayload memory attestation, uint256 value) internal override {}
